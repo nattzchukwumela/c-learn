@@ -1,8 +1,17 @@
 #include <iostream> // at the top we have imported one of the standard library for printing something on the screen
 
+// variables
+/*
+ in programming we use variables to store data in a computer's memory,
+ a variable is the name of a location in memory that holds a value.
+*/
+
 int main() {
+
+    int file_size = 100;
+    double sales = 9.99;
     // we used cout for the output
-    std::cout << "Hello world"; // this line is called a statement in c++
+    std::cout << file_size; // this line is called a statement in c++
     return 0;
     // the 0 returning tells our OS that the function executed properly, so if another number is returned this would mean the code ran into an error
 }
