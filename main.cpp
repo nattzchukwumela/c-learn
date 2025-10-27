@@ -12,6 +12,10 @@ int main() {
     double sales = 9.99;
     // we used cout for the output
     std::cout << file_size; // this line is called a statement in c++
+
+    // the code below should be a constant, so we don't accidentally change it
+    const double pi = 3.14;
+
     return 0;
     // the 0 returning tells our OS that the function executed properly, so if another number is returned this would mean the code ran into an error
 }
