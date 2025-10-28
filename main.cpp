@@ -18,9 +18,15 @@ int main() {
 
     double x = 10;
     int y = 3;
-    int z = x / y;
+    double z = x / y;
 
     std::cout << z;
+
+    // increment operator
+    int p = 10;
+    int s = p++; // p = 11, y = 10
+    int c = ++p; // c = 11, p = 11
+    // the construct above will work for decrement operator
 
     return 0;
     // the 0 returning tells our OS that the function executed properly, so if another number is returned this would mean the code ran into an error
