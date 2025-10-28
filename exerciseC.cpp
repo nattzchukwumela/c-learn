@@ -34,7 +34,7 @@ int main() {
     cout << netIncome << endl;
 
     // summary
-    cout << "Totals sales:" << sales << endl
-         << "Total Tax Paid:" << totalTaxPaid << endl
-         << "Net income:" << netIncome << endl;
+    cout << "Totals sales: $" << sales << endl
+         << "Total Tax Paid: $" << totalTaxPaid << endl
+         << "Net income: $" << netIncome << endl;
 }

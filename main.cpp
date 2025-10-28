@@ -29,5 +29,6 @@ int main() {
     // the construct above will work for decrement operator
 
     return 0;
-    // the 0 returning tells our OS that the function executed properly, so if another number is returned this would mean the code ran into an error
+    // the 0 returning tells our OS that the function executed properly,
+    // so if another number is returned this would mean the code ran into an error
 }
