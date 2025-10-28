@@ -3,6 +3,15 @@
 /*
  * Exercise
  */
+
+ int answer() {
+     int x = 10;
+     double y = 5;
+     double z = (x + 10) / (3 * y);
+     std::cout << z;
+     return 0;
+ }
+
 int main() {
     int x = 10;
     int y = 5;
@@ -14,5 +23,6 @@ int main() {
     double z = c / d;
 
     std::cout << z;
+    answer();
     return 0;
 }
