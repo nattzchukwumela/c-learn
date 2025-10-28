@@ -1,5 +1,7 @@
 #include <iostream>
 
+using namespace std;
+
 /*
  * Exercise
  */
@@ -8,7 +10,7 @@
      int x = 10;
      double y = 5;
      double z = (x + 10) / (3 * y);
-     std::cout << z;
+     cout << z;
      return 0;
  }
 
@@ -22,7 +24,7 @@ int main() {
     int d = b / 5;
     double z = c / d;
 
-    std::cout << z;
+    cout << z; // output: 1.3
     answer();
     return 0;
 }
